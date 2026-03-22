@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+airflow-webserver.pid
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Data files (too large for git)
+data/*.csv
+data/*.parquet
+data/*.json
+data/*.geojson
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Databricks
+.databricks/
+*.dbc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Docker
+*.log
